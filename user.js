@@ -50,6 +50,7 @@ function dangbai(){
     saveData("baiviet", baiviet);
     hienthibai();
     lammoi();
+    locChuDe();
 }
 //HIỂN THỊ BÀI VIẾT
 function hienthibai(ketqua = null){
@@ -215,6 +216,7 @@ function xoabaiviet(id){
     baiviet = baiviet.filter(bv => bv.id !== id);
     saveData("baiviet", baiviet);
     hienthibai();
+    locChuDe();
 }
 //XÓA BÌNH LUẬN
 function xoabinhluan(id, i){
@@ -229,6 +231,7 @@ function locChuDe(){
     let baiviet = getData("baiviet");
     let dsChuDe = [...new Set(baiviet.map(bv => bv.chude))];
     let locchude = document.getElementById("locchude");
+    locchude.innerHTML = '<option value="Tất cả">Tất cả</option>';
     dsChuDe.forEach(cd => {
         let option = document.createElement("option");
         option.value = cd;

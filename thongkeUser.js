@@ -8,7 +8,7 @@ function thongkebaivietcuatoi(){
     let soBaiRiengTu = 0;
     let soTym = 0;
     let soBinhLuan = 0;
-    let dsChuDe = [...new Set(baiviet.map(bv => bv.chude))];
+    let dsChuDe = [...new Set(BaiViet.map(bv => bv.chude))];
     let soChuDe = dsChuDe.length;
     BaiViet.forEach(element =>{
         if (element.status === "Công khai"){
