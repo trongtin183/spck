@@ -14,6 +14,10 @@
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         background-color: #f7f9fd;
     }
+    .tieudephai{
+        display:flex;
+        justify-content: space-between;
+    }
     .topbar{
         background-color: white;
         box-sizing: border-box;
@@ -38,24 +42,26 @@
         margin: 5px 5px 0px 20px;
     }
     .quaylai{
-        width: 130px;
-        height: 60px;
+        width: 100px;
+        height: 40px;
         border-radius: 30px;
         border: none;
         cursor: pointer;
+    
     }
     #chedotoi{
-        width: 120px;
-        height: 60px;
+        width: 100px;
+        height: 40px;
         background-color: white;
         border: none;
         cursor: pointer;
+        
     }
    
     .dangxuat{
         background-color:#f70076;
-        width: 120px;
-        height: 60px;
+        width: 100px;
+        height: 40px;
         border-radius: 30px;
         border: none;
         color: white;
@@ -82,48 +88,49 @@
         font-weight: bold;
         font-size: 25px;
         box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        text-align:center;
     }
-    .mau > div{
-        margin: 45px 30px 20px 105px;
-        font-weight: lighter;
+    p{
+        margin-top: 35px;
     }
 </style>
 <body>
     <div class="topbar">
         <div class="tieudetrai">
             <span class="tieude">Thống kê của tôi</span>
-            <div class="xinchao"></div>
+            <p class="xinchao"></p>
         </div>
         <div class="tieudephai">
             <button class="quaylai" onclick="location.href='user.html'">Quay lại</button>
             <button class="dangxuat" onclick="logout()">Đăng xuất</button>
             <button id="chedotoi" style="font-size: 30px;">&#127774;</button>
+            
         </div>
     </div>
         <div class="chung">
             <div class="mau">
-                Tổng bài của tôi
-                <div id="thongkebaiviet"></div>
+                <span>Tổng bài của tôi</span>
+                <p id="thongkebaiviet"></p>
             </div>
             <div class="mau">
-                Bài public
-                <div id="thongkepublic"></div>
+                <span> Bài public</span>
+                <p id="thongkepublic"></p>
             </div>
             <div class="mau">
-                Bài private
-                <div id="thongkeprivate"></div>
+                <span>Bài private</span>
+                <p id="thongkeprivate"></p>
             </div>
             <div class="mau">
-                Lượt tim nhận
-                <div id="thongketym"></div>
+                <span>Lượt tim nhận</span>
+                <p id="thongketym"></p>
             </div>
             <div class="mau">
-                Bình luận nhận
-                <div id="thongkebinhluan"></div>
+                <span>Bình luận nhận</span>
+                <p id="thongkebinhluan"></p>
             </div>
             <div class="mau">
-                Theo chủ đề
-                <div id="thongkechude"></div>
+                <span>Theo chủ đề</span>
+                <p id="thongkechude"></p>
             </div>
         </div>
         <script src="main.js"></script>

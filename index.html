@@ -47,8 +47,11 @@
         font-size: 29px;
         font-weight: bold;
     }
-
-    
+    h4{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-left: 5%;
+        margin-top: 20px;
+    }
     input{
         box-sizing: border-box;
         margin-left: 5%;
@@ -134,7 +137,7 @@
     margin-left: 28px;
     }
     .cach{
-        margin-top: 10px;
+        margin-top: 15px;
     }
 </style>
 <body>
@@ -147,11 +150,11 @@
             <div style="width: 100%" class="thu">
                 <span>Personal Content Hub</span>
                 <div>
-                    <label>Tên đăng nhập:</label>
-                    <input type="text" placeholder="Tên đăng nhập" id="loginUser"><br>
+                    <label for="loginUser">Tên đăng nhập:</label>
+                    <input type="text" placeholder="Tên đăng nhập" id="loginUser">
                 </div>
                 <div class="cach">
-                    <label>Mật khẩu:</label>
+                    <label for="loginPass">Mật khẩu:</label>
                     <input type="password" placeholder="Mật khẩu" id="loginPass">
                 </div>
                 <div class="nhacnho">Sai tài khoản hoặc mật khẩu!</div>
@@ -163,8 +166,5 @@
     </div>
     <script src="main.js"></script>
     <script src="dangnhap.js"></script>
-    <script>
-        tkAdminCoSan();
-    </script>
 </body>
 </html>

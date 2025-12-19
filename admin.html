@@ -27,7 +27,7 @@
     }
     .tieude{
         font-weight: bolder;
-        font-size: 40px;
+        font-size: 35px;
         margin-top: 2px;
     }
     .xinchao{
@@ -37,16 +37,20 @@
     .topbar button{
         margin: 5px 5px 0px 20px;
     }
+    .tieudephai{
+        display: flex;
+        justify-content: space-between;
+    }
     .thongke{
-        width: 190px;
-        height: 60px;
+        width: 150px;
+        height: 40px;
         border-radius: 30px;
         border: none;
         cursor: pointer;
     }
     #chedotoi{
-        width: 120px;
-        height: 60px;
+        width: 100px;
+        height: 40px;
         border-radius: 30px;
         border: none;
         cursor: pointer;
@@ -57,8 +61,8 @@
     }
     .dangxuat{
         background-color: #f70076;
-        width: 120px;
-        height: 60px;
+        width: 100px;
+        height: 40px;
         border-radius: 30px;
         border: none;
         color: white;
@@ -77,7 +81,7 @@
     .container{
         background-color: white;
         width: 45%;
-        height: 290px;
+        height: 300px;
         border-radius: 10px;
         box-shadow: 0 4px 8px rgba(0,0,0,0.3);
         padding-top: 20px;
@@ -86,7 +90,7 @@
     .bocuc{
         background-color: white;
         width: 45%;
-        min-height: 290px;
+        min-height: 300px;
         border-radius: 10px;
         box-shadow: 0 4px 8px rgba(0,0,0,0.3);
         padding-top: 20px;
@@ -95,33 +99,38 @@
     h2{
         margin-top: 50px;
     }
-    b{
+    b{  
+        box-sizing: border-box;
         font-size: 12px;
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        margin-left: 5%;
         margin-top: 15px;
         display: inline-block;
         width: 30%;
         vertical-align: middle;
+        padding-left: 80px;
     }
     h3{
-        font-size: 13px;
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         margin-left: 5%;
         margin-top: 15px;
-        display: inline-block;
-        width: 30%;
-        vertical-align: middle;
     }
-    .p1{
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        margin-top: 2%;
-        margin-left: 5%;
-        font-weight: bold;
-        font-size:15px;
-    }
-    .p1.dark-mode{
+    h3.dark-mode, .lb2.dark-mode{
         color: #ffffff;
+    }
+    .lb2{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: bold;
+        font-size:12px;
+    }
+    .row{
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+    .row label{
+        box-sizing: border-box;
+        width: 30%;
+        padding-left: 80px;
     }
     .container button{
         box-sizing: border-box;
@@ -142,7 +151,7 @@
     }
     input, select{
         box-sizing: border-box;
-        margin-left: 30px;
+        margin-left: 100px;
         margin-top: 15px;
         width: 50%;
         height: 35px;
@@ -157,6 +166,7 @@
         margin-top: 10px;
     }
     .noidung{
+        margin-top: 12px;
         margin-bottom: 5px;
         display: flex;
         justify-content: space-around;
@@ -227,7 +237,7 @@
     }
     body.dark-mode .taikhoan2{
     color:black;
-}
+    }
 </style>
 <body onload="hienthidanhsachtaikhoan()">
     <div class="topbar">
@@ -243,9 +253,9 @@
     </div>
     <div class="main">
         <div class="container">
-            <p class="p1">Thêm tài khoản mới</p>
-            <div><b>Tên đăng nhập</b><input type="text" id="regAdmin"></div>
-            <div><b>Mật khẩu</b><input type="password" id="regPass"></div>
+            <h3>Thêm tài khoản mới</h3>
+            <div class="row"><label class="lb2">Tên đăng nhập</label><input type="text" id="regAdmin"></div>
+            <div class="row"><label class="lb2">Mật khẩu</label><input type="password" id="regPass"></div>
             <div style="margin-bottom: 20px;">
                 <b>Vai trò</b><select class="selectrole">
                     <option>User</option>
@@ -257,7 +267,7 @@
             <button onclick="registerAdmin()">Tạo tài khoản</button><br>
         </div>
         <div class="bocuc">  
-            <p class="p2">Danh sách tài khoản</p>
+            <h3>Danh sách tài khoản</h3>
             <div class="noidung">
                 <span class="indam">Username</span>
                 <span class="indam">Vai trò</span>

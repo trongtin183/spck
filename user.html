@@ -27,8 +27,12 @@
     }
     .tieude{
         font-weight: bolder;
-        font-size: 40px;
+        font-size: 35px;
         margin-top: 2px;
+    }
+    .tieudephai{
+        display: flex;
+        justify-content: space-between;
     }
     .xinchao{
         font-size: 15px;
@@ -38,15 +42,15 @@
         margin: 5px 5px 0px 20px;
     }
     .thongke{
-        width: 190px;
-        height: 60px;
+        width: 135px;
+        height: 40px;
         border-radius: 30px;
         border: none;
         cursor: pointer;
     }
     #chedotoi{
-        width: 120px;
-        height: 60px;
+        width: 100px;
+        height: 40px;
         background-color: white;
         border: none;
         cursor: pointer;
@@ -56,8 +60,8 @@
     }
     .dangxuat{
         background-color: #f70076;
-        width: 120px;
-        height: 60px;
+        width: 100px;
+        height:40px;
         border-radius: 30px;
         border: none;
         color: white;
@@ -122,8 +126,8 @@
         box-sizing: border-box;
         background-color: blue;
         color: white;
-        width: 30%;
-        height: 55px;
+        width: 100px;
+        height: 40px;
         margin: 23px 20px 0px 80px;
         border-radius: 30px;
         border-style: none;
@@ -135,8 +139,8 @@
         box-sizing: border-box;
         background-color: #f70076;
         color: white;
-        width: 30%;
-        height: 55px;
+        width: 100px;
+        height: 40px;
         margin: 20px 0px 30px 40px;
         border-radius: 30px;
         border-style: none;
@@ -251,8 +255,8 @@
 <body onload="hienthibai()">
     <div class="topbar">
         <div class="tieudetrai">
-            <div class="tieude">Trung tâm nội dung</div>
-            <div class="xinchao"></div>
+            <span class="tieude">Trung tâm nội dung</span>
+            <p class="xinchao"></p>
         </div>
         <div class="tieudephai">
             <button class="thongke" onclick="location.href='thongkeUser.html'">Thống kê của tôi</button>
@@ -264,26 +268,26 @@
         <div class="noidung">
             <h3>Thêm/Sửa nội dung</h3>
             <div>
-                Tiêu đề
+                <span>Tiêu đề</span>
                 <input class="input1" id="tieude" type="text">
             </div>
             <div>
-                Chủ đề
+                <span>Chủ đề</span>
                 <input class="input1" id="chude" type="text">
             </div>
             <div>
-                Mô tả ngắn
+                <span>Mô tả ngắn</span>
                 <input class="input1" id="mota" type="text">
             </div>
             <div>
-                Quyền hiển thị
+                <span>Quyền hiển thị</span>
                 <select name="" class="status">
                     <option value="Công khai">Công khai</option>
                     <option value="Riêng tư">Riêng tư</option>
                 </select>
             </div>
             <div>
-                Nội dung chi tiết
+                <span>Nội dung chi tiết</span>
                 <textarea name="" class="input2" id="noidungbaiviet"></textarea>
             </div>
             <button class="dangbai" onclick="dangbai()">Đăng bài</button>

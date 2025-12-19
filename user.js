@@ -56,9 +56,11 @@ function dangbai(){
 function hienthibai(ketqua = null){
     let NguoiDung = localStorage.getItem("NguoiDung");
     let baiviet = ketqua || getData("baiviet");
+    let account = getData("accounts");
+    let role = account.role;
     let html = "";
-    baiviet.forEach((bv) => {
-        if (bv.status === "Riêng tư" && bv.NguoiDung !== NguoiDung) {
+    baiviet.forEach(bv => {
+        if (bv.status === "Riêng tư" && bv.NguoiDung !== NguoiDung && role === "User") {
             return;
         }
         else{html += `
@@ -132,7 +134,7 @@ function chitiet(id){
             <div style="width: 96%; height: auto; padding: 10px 0px 13px 0px;border: 1px solid gray; border-radius: 20px; margin-top: 10px;">
                 <div>${NguoiDung === bv.NguoiDung
                     ? `<button class="cantlike">Không thể thích</button> ${bv.tym} lượt thích`
-                    : `<button class="liked" id="datym_${bv.id}" onclick="tymbaiviet('${bv.id}')">${bv.NguoiTym.includes(NguoiDung) ? "Đã thích" : "Thích"}</button> ${bv.tym} lượt thích`              
+                    : `<button class="liked" id="datym_${bv.id}" onclick="tymbaiviet('${bv.id}')">${bv.NguoiTym.includes(NguoiDung) ? "Đã thích" : "Thích"}</button> <span id="tym_${bv.id}">${bv.tym}</span>&nbsp;lượt thích`              
                 }</div>
             </div>
         </div>
@@ -187,6 +189,7 @@ function tymbaiviet(id){
         datym.innerText = "Thích";
         datym.style.color = "Black";
         document.getElementById(`soluongtym_${id}`).innerText = post.tym;
+        document.getElementById(`tym_${id}`).innerText = post.tym;
     }
     else{
         post.tym++;
@@ -194,6 +197,7 @@ function tymbaiviet(id){
         datym.innerText = "Đã thích";
         datym.style.color = "blue";
         document.getElementById(`soluongtym_${id}`).innerText = post.tym;
+        document.getElementById(`tym_${id}`).innerText = post.tym;
     }
     saveData("baiviet", baiviet);
 }
