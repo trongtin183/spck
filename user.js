@@ -267,6 +267,7 @@ const body = document.querySelector('body');
 const tieudetrai = document.querySelector('.tieudetrai');
 const khungnoidung = document.querySelector('.noidung');
 const baiviet = document.querySelector('.baiviet');
+const dichuyen1 = document.querySelector('.dichuyen1');
 const postopup = document.getElementById('postPopup');
 const darkmode = localStorage.getItem("dark-mode");
 if (darkmode === "on"){
@@ -276,6 +277,7 @@ if (darkmode === "on"){
     body.style.backgroundColor ="#0f1629";
     khungnoidung.style.backgroundColor = "#1c2839";
     khungnoidung.style.color = "white";
+    dichuyen1.style.color = "white";
     baiviet.style.backgroundColor = "#1c2839";
     baiviet.style.color = "white";
     postopup.style.backgroundColor = "#1c2839";
@@ -292,6 +294,7 @@ if (document.body.classList.contains('dark-mode')) {
     body.style.backgroundColor ="#0f1629";
     khungnoidung.style.backgroundColor = "#1c2839";
     khungnoidung.style.color = "white";
+    dichuyen1.style.color = "white";
     baiviet.style.backgroundColor = "#1c2839";
     baiviet.style.color = "white";
     postopup.style.backgroundColor = "#1c2839";
@@ -306,6 +309,7 @@ else{
     body.style.backgroundColor ="white";
     khungnoidung.style.backgroundColor = "white";
     khungnoidung.style.color = "black";
+    dichuyen1.style.color = "black";
     baiviet.style.backgroundColor = "white";
     baiviet.style.color = "black";
     postopup.style.backgroundColor = "white";

@@ -41,13 +41,20 @@
     button{
         margin: 5px 5px 0px 20px;
     }
-    .quaylai{
-        width: 100px;
+    .dichuyen{
+        color: black;
+        background: none;
+        width: 150px;
         height: 40px;
         border-radius: 30px;
         border: none;
         cursor: pointer;
-    
+    }
+    .dichuyen:hover{
+        background-color: #e6e6e6;
+    }
+    .dichuyen1{
+        width: 90px;
     }
     #chedotoi{
         width: 100px;
@@ -93,6 +100,10 @@
     p{
         margin-top: 35px;
     }
+    .hientai{
+        font-weight: bolder;
+        color: blue;
+    }
 </style>
 <body>
     <div class="topbar">
@@ -101,7 +112,8 @@
             <p class="xinchao"></p>
         </div>
         <div class="tieudephai">
-            <button class="quaylai" onclick="location.href='user.html'">Quay lại</button>
+            <button class="dichuyen dichuyen1 hientai" onclick="location.href='#'">Thống kê</button>
+            <button class="dichuyen dichuyen2" onclick="location.href='user.html'">Trung tâm nội dung</button>
             <button class="dangxuat" onclick="logout()">Đăng xuất</button>
             <button id="chedotoi" style="font-size: 30px;">&#127774;</button>
             

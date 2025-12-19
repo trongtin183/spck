@@ -37,7 +37,8 @@
     button{
         margin: 5px 5px 0px 20px;
     }
-    .quaylai{
+    .dichuyen{
+        background: none;
         width: 100px;
         height: 40px;
         border-radius: 30px;
@@ -52,7 +53,7 @@
         cursor: pointer;
         background-color: white;
     }
-    .quaylai:hover{
+    .dichuyen:hover{
         background-color: #c7c7c7;
     }
     .dangxuat{
@@ -98,7 +99,7 @@
     }
     .thongke{
         width: 40%;
-        height: 530px;
+        min-height: 530px;
         background-color: white;
         border-radius: 20px;
         box-shadow: 0 4px 8px rgba(0,0,0,0.3);
@@ -233,6 +234,10 @@
     .liked:hover{
         background-color: #e6e6e6;
     }
+    .hientai{
+        font-weight: bold;
+        color: blue;
+    }
 </style>
 <body onload="hienthibai()">
     <div class="topbar">
@@ -241,7 +246,8 @@
             <p class="xinchao"></p>
         </div>
         <div class="tieudephai">
-            <button class="quaylai" onclick="location.href='admin.html'">Trang admin</button>
+            <button class="dichuyen hientai" onclick="location.href='#'">Thống kê</button>
+            <button class="dichuyen dichuyen2" onclick="location.href='admin.html'">Quản trị</button>
             <button class="dangxuat" onclick="logout()">Đăng xuất</button>
             <button id="chedotoi" style="font-size: 30px;">&#127774;</button>
         </div>

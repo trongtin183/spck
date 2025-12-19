@@ -192,14 +192,27 @@ function timkiemTieuDe(){
 const btn = document.getElementById('chedotoi');
 const topbar = document.querySelector('.topbar');
 const body = document.querySelector('body');
+const thongke = document.querySelector('.thongke');
+const dichuyen2 = document.querySelector('.dichuyen2');
 const tieudetrai = document.querySelector('.tieudetrai');
 const maus = document.querySelectorAll('.mau');
+const baiviet = document.querySelector('.baiviet');
+const h3 = document.querySelector('h3');
+const postopup = document.getElementById('postPopup');
 const darkmode = localStorage.getItem("dark-mode");
+
 if (darkmode === "on"){
     document.body.classList.add("dark-mode");
     body.style.backgroundColor ="#0f1629";
     topbar.style.backgroundColor = "#0f1629";
     tieudetrai.style.color = "white";
+    h3.style.color = "white";
+    dichuyen2.style.color = "white";
+    baiviet.style.color = "white";
+    thongke.style.backgroundColor = "#1c2333";
+    baiviet.style.backgroundColor = "#1c2333";
+    postopup.style.backgroundColor = "#1c2839";
+    postopup.style.color = "white";
     btn.innerHTML = "&#127769;";
     btn.style.backgroundColor ="#0f1629";
     maus.forEach(item=>{
@@ -213,6 +226,13 @@ btn.addEventListener('click', () => {
         body.style.backgroundColor ="#0f1629";
         topbar.style.backgroundColor = "#0f1629";
         tieudetrai.style.color = "white";
+        dichuyen2.style.color = "white";
+        thongke.style.backgroundColor = "#1c2333";
+        baiviet.style.backgroundColor = "#1c2333";
+        baiviet.style.color = "white";
+        postopup.style.backgroundColor = "#1c2839";
+        postopup.style.color = "white";
+        h3.style.color = "white";
         btn.innerHTML = "&#127769;";
         btn.style.backgroundColor ="#0f1629";
         maus.forEach(item=>{
@@ -224,11 +244,18 @@ btn.addEventListener('click', () => {
     else{
         body.style.backgroundColor ="white";
         topbar.style.backgroundColor = "white";
+        thongke.style.backgroundColor = "white";
+        baiviet.style.backgroundColor = "white";
+        baiviet.style.color = "black";
+        dichuyen2.style.color = "black";
+        postopup.style.backgroundColor = "white";
+        postopup.style.color = "black";
         tieudetrai.style.color = "black";
-        btn.style.backgroundColor="white"
+        btn.style.backgroundColor="white";
+        h3.style.color = "black";
         btn.innerHTML = "&#127774;";
         maus.forEach(item=>{
-            item.style.backgroundColor = "#c7c7c7";
+            item.style.backgroundColor = "white";
             item.style.color = "black";
         });
         localStorage.setItem("dark-mode", "off");

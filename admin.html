@@ -41,8 +41,8 @@
         display: flex;
         justify-content: space-between;
     }
-    .thongke{
-        width: 150px;
+    .dichuyen{
+        width: 100px;
         height: 40px;
         border-radius: 30px;
         border: none;
@@ -56,7 +56,7 @@
         cursor: pointer;
         background-color: white;
     }
-    .thongke:hover{
+    .dichuyen:hover{
         background-color: #c7c7c7;
     }
     .dangxuat{
@@ -166,7 +166,7 @@
         margin-top: 10px;
     }
     .noidung{
-        margin-top: 12px;
+        margin-top: 14  px;
         margin-bottom: 5px;
         display: flex;
         justify-content: space-around;
@@ -236,7 +236,10 @@
         background-color: #ff4545;
     }
     body.dark-mode .taikhoan2{
-    color:black;
+        color:black;
+    }
+    .hientai{
+        font
     }
 </style>
 <body onload="hienthidanhsachtaikhoan()">
@@ -246,8 +249,8 @@
             <p class="xinchao"></p>
         </div>
         <div class="tieudephai">
-            <button class="thongke" onclick="location.href='thongkeAdmin.html'">Thống kê hệ thống</button>
-            <button class="dangxuat" onclick="logout()">Đăng xuất</button>
+            <button class="dichuyen" onclick="location.href='thongkeAdmin.html'">Thống kê</button>
+            <button class="dichuyen hientai" onclick="location.href='#'">Quản trị</button>            <button class="dangxuat" onclick="logout()">Đăng xuất</button>
             <button id="chedotoi" style="font-size: 30px;">&#127774;</button>
         </div>
     </div>

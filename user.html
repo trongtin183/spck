@@ -41,12 +41,20 @@
     button{
         margin: 5px 5px 0px 20px;
     }
-    .thongke{
-        width: 135px;
+    .dichuyen{
+        color: black;
+        background: none;
+        width: 150px;
         height: 40px;
         border-radius: 30px;
         border: none;
         cursor: pointer;
+    }
+    .dichuyen:hover{
+        background-color: #e6e6e6;
+    }
+    .dichuyen1{
+        width: 90px;
     }
     #chedotoi{
         width: 100px;
@@ -54,9 +62,6 @@
         background-color: white;
         border: none;
         cursor: pointer;
-    }
-    .thongke:hover{
-        background-color: #c7c7c7;
     }
     .dangxuat{
         background-color: #f70076;
@@ -251,6 +256,10 @@
     .liked:hover{
         background-color: #e6e6e6;
     }
+    .hientai{
+        font-weight: bold;
+        color: blue;
+    }
 </style>
 <body onload="hienthibai()">
     <div class="topbar">
@@ -259,7 +268,8 @@
             <p class="xinchao"></p>
         </div>
         <div class="tieudephai">
-            <button class="thongke" onclick="location.href='thongkeUser.html'">Thống kê của tôi</button>
+            <button class="dichuyen dichuyen1" onclick="location.href='thongkeUser.html'">Thống kê</button>
+            <button class="dichuyen dichuyen2 hientai" onclick="location.href='#'">Trung tâm nội dung</button>
             <button class="dangxuat" onclick="logout()">Đăng xuất</button>
             <button id="chedotoi" style="font-size: 30px;">&#127774;</button>
         </div>
