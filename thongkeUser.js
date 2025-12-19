@@ -41,10 +41,10 @@ if (darkmode === "on"){
         btn.innerHTML = "&#127769;";
         btn.style.backgroundColor ="#0f1629";
         maus.forEach(item=>{
-        item.style.backgroundColor = "#1c2839";
-        item.style.color = "white";
+            item.style.backgroundColor = "#1c2839";
+            item.style.color = "white";
         })
-    }
+}
 btn.addEventListener('click', () => {
     document.body.classList.toggle('dark-mode');
     if (document.body.classList.contains('dark-mode')){

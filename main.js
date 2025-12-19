@@ -28,15 +28,16 @@ function tkAdminCoSan(){
         saveData("accounts", accounts)
     }
 }
+tkAdminCoSan();
 //ĐĂNG XUẤT
 function logout(){
     localStorage.removeItem("NguoiDung");
-    location.href = "dangnhap.html";
+    location.href = "index.html";
 }
 //TIÊU ĐỀ TRANG
 let trangHienTai = window.location.pathname.split("/").pop();
-if (!(trangHienTai === "dangnhap.html" || trangHienTai ==="dangky.html")){
+if (!(trangHienTai === "index.html" || trangHienTai ==="dangky.html")){
     let xinchao = localStorage.getItem("NguoiDung");
-    if (!xinchao) location.href="dangnhap.html";
+    if (!xinchao) location.href="index.html";
     document.querySelector(".xinchao").innerText = "Xin chào, " + xinchao +"!";
 };

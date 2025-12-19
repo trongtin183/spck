@@ -142,6 +142,15 @@
     .thu{
         margin-left: 70px;        
     }   
+    label {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    margin-left: 28px;
+    }
+    .cach{
+        margin-top: 10px;
+    }
 </style>
 <body>
     <div class="chung">
@@ -152,11 +161,15 @@
         <div class="container">
             <div class="thu"style="width: 100%;">
                 <span>Personal Content Hub</span>
-                <h4>Tên đăng nhập:</h4>
-                <input type="text" placeholder="Tên đăng nhập" id="regUser"><br>
-                <h4>Mật khẩu:</h4>
-                <input type="password" placeholder="Mật khẩu" id="regPass">
-                <input class="xacnhan" type="password" placeholder="Xác nhận lại mật khẩu" id="confirmPass">
+                <div>
+                    <label>Tên đăng nhập:</label>
+                    <input type="text" placeholder="Tên đăng nhập" id="regUser"><br>
+                </div>
+                <div class="cach">
+                    <label>Mật khẩu:</label>
+                    <input type="password" placeholder="Mật khẩu" id="regPass">
+                    <input class="xacnhan" type="password" placeholder="Xác nhận lại mật khẩu" id="confirmPass">
+                </div>
                 <div class="regSuccess">Đăng ký thành công!</div>
                 <div class="nhac">Điền đầy đủ thông tin!</div>
                 <div class="cfPass2">Xác nhận lại mật khẩu.</div>
@@ -164,7 +177,7 @@
                 <div class="existence">Người dùng đã tồn tại!</div>
                 <div></div>
                 <button onclick="registerUser()" class="register-button">Đăng ký</button>
-                <div class="chuyendoi"><a href="dangnhap.html"><u>Đã có tài khoản</u></a></div>
+                <div class="chuyendoi"><a href="index.html"><u>Đã có tài khoản</u></a></div>
             </div>
             <div id="toi" style="font-size: 30px;">&#127774;</div>
         </div>

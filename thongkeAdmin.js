@@ -21,6 +21,7 @@ function thongkeadmin(){
     document.getElementById("tongluotthich").innerText = tongTym;
     document.getElementById("tongbinhluan").innerText = tongBinhLuan;
 }
+thongkeadmin();
 //CHẾ ĐỘ TỐI
 const btn = document.getElementById('chedotoi');
 const topbar = document.querySelector('.topbar');

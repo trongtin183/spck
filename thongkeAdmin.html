@@ -75,28 +75,50 @@
         justify-content: center;
     }
     .mau{
-        box-sizing: border-box;
-        width: 300px;
-        height: 200px;
+        width: 100px;
+        height: 50px;
         color: black;
         background-color: white;
-        margin: 70px 100px 0px 60px;
+        margin: 40px 25px 10px 25px;
         padding: 30px;
         border-radius: 10px;
         font-weight: bold;
-        font-size: 25px;
+        font-size: 15px;
         box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        text-align: center;
     }
     .mau > div{
         margin: 45px 30px 20px 105px;
         font-weight: lighter;
     }
+    .trang{
+        display: flex;
+        justify-content: space-around;
+        padding-top: 5%;
+    }
+    .thongke{
+        width: 40%;
+        min-height: 530px;
+        background-color: white;
+        border-radius: 20px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .baiviet{
+        width: 40%;
+        min-height: 500px;
+        background-color: white;
+        border-radius: 20px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
 </style>
 <body>
     <div class="topbar">
         <div class="tieudetrai">
-            <div class="tieude">Thống kê hệ thống</div>
-            <div class="xinchao"></div>
+            <span class="tieude">Thống kê hệ thống</span>
+            <p class="xinchao"></p>
         </div>
         <div class="tieudephai">
             <button class="quaylai" onclick="location.href='admin.html'">Trang admin</button>
@@ -104,32 +126,41 @@
             <button id="chedotoi" style="font-size: 30px;">&#127774;</button>
         </div>
     </div>
-        <div class="chung">
+    <div class="trang">
+        <div class="thongke">
             <div class="mau">
-                Tổng user
-                <div id="tonguser"></div>
+                <span>Tổng user</span>
+                <p id="tonguser"></p>
             </div>
             <div class="mau">
-                Tổng bài viết
-                <div id="tongbaiviet"></div>
+                <span>Tổng bài viết</span>
+                <p id="tongbaiviet"></p>
             </div>
             <div class="mau">
-                Bài public
-                <div id="tongpublic"></div>
+                <span>Bài public</span>
+                <p id="tongpublic"></p>
             </div>
             <div class="mau">
-                Lượt thích
-                <div id="tongluotthich"></div>
+                <span>Lượt thích</span>
+                <p id="tongluotthich"></p>
             </div>
             <div class="mau">
-                Bình luận
-                <div id="tongbinhluan"></div>
-            </div>
+                <span>Bình luận</span>
+                <p id="tongbinhluan"></p>
+            </div>    
         </div>
-        <script src="main.js"></script>
-        <script src="thongkeAdmin.js"></script>
-        <script>
-            thongkeadmin();
-        </script>
+        <div class="baiviet">
+            <h3>Danh sách bài viết</h3>
+            <div style="display: flex; justify-content: space-between; padding: 2px 40px 0px 40px;">
+                <input type="text" placeholder="Tìm kiếm" id="timkiemtieude" oninput="timkiemTieuDe()" class="input1" style="width: 50%;">
+                <select name="" id="locchude" onchange="locBaiTheoChuDe()">
+                    <option value="Tất cả">Tất cả</option>
+                </select>
+            </div>
+            <div id="feed"></div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+    <script src="thongkeAdmin.js"></script>
 </body>
 </html>
