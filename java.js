@@ -171,7 +171,7 @@ function dangbai(){
     let now = new Date();
     let thoigian = now.toLocaleString();
     if(!tieude || tieude === "Nhập tiêu đề"){
-        showError("tieude", "Nhập tiêu đề")
+          or("tieude", "Nhập tiêu đề")
         return;
     }
     if(!chude || chude === "Nhập chủ đề"){

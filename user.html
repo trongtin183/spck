@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Trung tâm nội dung</title>
 </head>
 <style>
     *{
@@ -304,63 +304,10 @@
     <div id="postPopup" class="popup">
         <div id="popup"></div>
     </div>
-    <script src="java.js"></script>
+    <script src="main.js"></script>
+    <script src="user.js"></script>
     <script>
         locChuDe();
-        const btn = document.getElementById('chedotoi');
-        const topbar = document.querySelector('.topbar');
-        const body = document.querySelector('body');
-        const tieudetrai = document.querySelector('.tieudetrai');
-        const khungnoidung = document.querySelector('.noidung');
-        const baiviet = document.querySelector('.baiviet');
-        const postopup = document.getElementById('postPopup');
-        const darkmode = localStorage.getItem("dark-mode");
-        if (darkmode === "on"){
-            document.body.classList.add("dark-mode");
-            tieudetrai.style.color = "white";
-            topbar.style.backgroundColor = "#0f1629";
-            body.style.backgroundColor ="#0f1629";
-            khungnoidung.style.backgroundColor = "#1c2839";
-            khungnoidung.style.color = "white";
-            baiviet.style.backgroundColor = "#1c2839";
-            baiviet.style.color = "white";
-            postopup.style.backgroundColor = "#1c2839";
-            postopup.style.color = "white";
-            btn.innerHTML = "&#127769;";
-            btn.style.backgroundColor ="#0f1629";
-        }
-        btn.addEventListener('click', () => {
-        document.body.classList.toggle('dark-mode');
-
-        if (document.body.classList.contains('dark-mode')) {
-            tieudetrai.style.color = "white";
-            topbar.style.backgroundColor = "#0f1629";
-            body.style.backgroundColor ="#0f1629";
-            khungnoidung.style.backgroundColor = "#1c2839";
-            khungnoidung.style.color = "white";
-            baiviet.style.backgroundColor = "#1c2839";
-            baiviet.style.color = "white";
-            postopup.style.backgroundColor = "#1c2839";
-            postopup.style.color = "white";
-            localStorage.setItem("dark-mode", "on")
-            btn.innerHTML = "&#127769;";
-            btn.style.backgroundColor ="#0f1629";
-        }
-        else{
-            tieudetrai.style.color = "black";
-            topbar.style.backgroundColor = "white";
-            body.style.backgroundColor ="white";
-            khungnoidung.style.backgroundColor = "white";
-            khungnoidung.style.color = "black";
-            baiviet.style.backgroundColor = "white";
-            baiviet.style.color = "black";
-            postopup.style.backgroundColor = "white";
-            postopup.style.color = "black";
-            localStorage.setItem("dark-mode", "off");
-            btn.style.backgroundColor="white"
-            btn.innerHTML = "&#127774;";
-        }
-        });
     </script>
 </body>
 </html>
