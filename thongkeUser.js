@@ -27,12 +27,14 @@ function thongkebaivietcuatoi(){
     document.getElementById("thongkebinhluan").innerText = soBinhLuan;
     document.getElementById("thongkechude").innerText = soChuDe;
 }
+thongkebaivietcuatoi();
 //CHẾ ĐỘ TỐI
 const btn = document.getElementById('chedotoi');
 const topbar = document.querySelector('.topbar');
 const body = document.querySelector('body');
 const tieudetrai = document.querySelector('.tieudetrai');
 const maus = document.querySelectorAll('.mau');
+const dangxuat = document.querySelector('.dangxuat');
 const dichuyen2 = document.querySelector('.dichuyen2');
 const darkmode = localStorage.getItem("dark-mode");
 if (darkmode === "on"){
@@ -41,6 +43,7 @@ if (darkmode === "on"){
         tieudetrai.style.color = "white";
         btn.innerHTML = "&#127769;";
         dichuyen2.style.color = "white";
+        dangxuat.style.color = "white";
         btn.style.backgroundColor ="#0f1629";
         maus.forEach(item=>{
             item.style.backgroundColor = "#1c2839";
@@ -54,6 +57,7 @@ btn.addEventListener('click', () => {
         topbar.style.backgroundColor = "#0f1629";
         tieudetrai.style.color = "white";
         dichuyen2.style.color = "white";
+        dangxuat.style.color = "white";
         btn.innerHTML = "&#127769;";
         btn.style.backgroundColor ="#0f1629";
         maus.forEach(item=>{
@@ -67,6 +71,7 @@ btn.addEventListener('click', () => {
         topbar.style.backgroundColor = "white";
         tieudetrai.style.color = "black";
         dichuyen2.style.color = "black";
+        dangxuat.style.color = "black";
         btn.style.backgroundColor="white"
         btn.innerHTML = "&#127774;";
         maus.forEach(item=>{

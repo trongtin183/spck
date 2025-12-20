@@ -27,7 +27,7 @@
     }
     .tieude{
         font-weight: bolder;
-        font-size: 35px;
+        font-size: 30px;
         margin-top: 2px;
     }
     .xinchao{
@@ -42,6 +42,8 @@
         justify-content: space-between;
     }
     .dichuyen{
+        background: none;
+        box-sizing: border-box;
         width: 100px;
         height: 40px;
         border-radius: 30px;
@@ -56,21 +58,17 @@
         cursor: pointer;
         background-color: white;
     }
-    .dichuyen:hover{
-        background-color: #c7c7c7;
-    }
     .dangxuat{
-        background-color: #f70076;
+        background: none;
         width: 100px;
         height: 40px;
         border-radius: 30px;
         border: none;
-        color: white;
         cursor: pointer;
         margin-left: 150px;
     }
-    .dangxuat:hover{
-        background-color: #fa66ad ;
+    .dangxuat:hover, .dichuyen:hover{
+        background-color: #c7c7c7;
         font-weight: bolder;
     }
     .main{
@@ -166,7 +164,7 @@
         margin-top: 10px;
     }
     .noidung{
-        margin-top: 14  px;
+        margin-top: 14px;
         margin-bottom: 5px;
         display: flex;
         justify-content: space-around;
@@ -239,7 +237,8 @@
         color:black;
     }
     .hientai{
-        font
+        font-weight: bold;
+        color: blue;
     }
 </style>
 <body onload="hienthidanhsachtaikhoan()">
@@ -249,8 +248,9 @@
             <p class="xinchao"></p>
         </div>
         <div class="tieudephai">
-            <button class="dichuyen" onclick="location.href='thongkeAdmin.html'">Thống kê</button>
-            <button class="dichuyen hientai" onclick="location.href='#'">Quản trị</button>            <button class="dangxuat" onclick="logout()">Đăng xuất</button>
+            <button class="dichuyen dichuyen1" onclick="location.href='thongkeAdmin.html'">Thống kê</button>
+            <button class="dichuyen hientai" onclick="location.href='#'">Quản trị</button>            
+            <button class="dangxuat" onclick="logout()">Đăng xuất</button>
             <button id="chedotoi" style="font-size: 30px;">&#127774;</button>
         </div>
     </div>
@@ -281,7 +281,7 @@
             <div id="danhsachtaikhoan" ></div>
         </div>
     </div>
-<script src="main.js"></script>
-<script src="admin.js"></script>
+    <script src="main.js"></script>
+    <script src="admin.js"></script>
 </body>
 </html>

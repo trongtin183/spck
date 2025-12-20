@@ -163,7 +163,7 @@ function locChuDe(){
     let baiviet = getData("baiviet");
     let dsChuDe = [...new Set(baiviet.map(bv => bv.chude))];
     let locchude = document.getElementById("locchude");
-    locchude.innerHTML = '<option value="Tất cả">Tất cả</option>';
+    locchude.innerHTML = '<option value="Tất cả chủ đề">Tất cả chủ đề</option>';
     dsChuDe.forEach(cd => {
         let option = document.createElement("option");
         option.value = cd;
@@ -171,10 +171,11 @@ function locChuDe(){
         locchude.appendChild(option);
     });
 }
+locChuDe();
 function locBaiTheoChuDe(){
     let baiviet = getData("baiviet");
     let chude = document.getElementById("locchude").value;
-    let ketqua = (chude === "Tất cả") 
+    let ketqua = (chude === "Tất cả chủ đề") 
         ? baiviet 
         : baiviet.filter(bv => bv.chude === chude);
     hienthibai(ketqua);
@@ -198,9 +199,9 @@ const tieudetrai = document.querySelector('.tieudetrai');
 const maus = document.querySelectorAll('.mau');
 const baiviet = document.querySelector('.baiviet');
 const h3 = document.querySelector('h3');
+const dangxuat = document.querySelector('.dangxuat');
 const postopup = document.getElementById('postPopup');
 const darkmode = localStorage.getItem("dark-mode");
-
 if (darkmode === "on"){
     document.body.classList.add("dark-mode");
     body.style.backgroundColor ="#0f1629";
@@ -214,6 +215,7 @@ if (darkmode === "on"){
     postopup.style.backgroundColor = "#1c2839";
     postopup.style.color = "white";
     btn.innerHTML = "&#127769;";
+    dangxuat.style.color = "white";
     btn.style.backgroundColor ="#0f1629";
     maus.forEach(item=>{
         item.style.backgroundColor = "#1c2839";
@@ -227,6 +229,7 @@ btn.addEventListener('click', () => {
         topbar.style.backgroundColor = "#0f1629";
         tieudetrai.style.color = "white";
         dichuyen2.style.color = "white";
+        dangxuat.style.color = "white";
         thongke.style.backgroundColor = "#1c2333";
         baiviet.style.backgroundColor = "#1c2333";
         baiviet.style.color = "white";
@@ -248,6 +251,7 @@ btn.addEventListener('click', () => {
         baiviet.style.backgroundColor = "white";
         baiviet.style.color = "black";
         dichuyen2.style.color = "black";
+        dangxuat.style.color = "black";
         postopup.style.backgroundColor = "white";
         postopup.style.color = "black";
         tieudetrai.style.color = "black";

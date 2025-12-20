@@ -56,7 +56,8 @@ function dangbai(){
 function hienthibai(ketqua = null){
     let NguoiDung = localStorage.getItem("NguoiDung");
     let baiviet = ketqua || getData("baiviet");
-    let account = getData("accounts");
+    let accounts = getData("accounts");
+    let account = accounts.find(acc => acc.username === NguoiDung);
     let role = account.role;
     let html = "";
     baiviet.forEach(bv => {
@@ -235,7 +236,7 @@ function locChuDe(){
     let baiviet = getData("baiviet");
     let dsChuDe = [...new Set(baiviet.map(bv => bv.chude))];
     let locchude = document.getElementById("locchude");
-    locchude.innerHTML = '<option value="Tất cả">Tất cả</option>';
+    locchude.innerHTML = '<option value="Tất cả chủ đề">Tất cả chủ đề</option>';
     dsChuDe.forEach(cd => {
         let option = document.createElement("option");
         option.value = cd;
@@ -243,10 +244,11 @@ function locChuDe(){
         locchude.appendChild(option);
     });
 }
+locChuDe();
 function locBaiTheoChuDe(){
     let baiviet = getData("baiviet");
     let chude = document.getElementById("locchude").value;
-    let ketqua = (chude === "Tất cả") 
+    let ketqua = (chude === "Tất cả chủ đề") 
         ? baiviet 
         : baiviet.filter(bv => bv.chude === chude);
     hienthibai(ketqua);
@@ -267,6 +269,7 @@ const body = document.querySelector('body');
 const tieudetrai = document.querySelector('.tieudetrai');
 const khungnoidung = document.querySelector('.noidung');
 const baiviet = document.querySelector('.baiviet');
+const dangxuat = document.querySelector('.dangxuat');
 const dichuyen1 = document.querySelector('.dichuyen1');
 const postopup = document.getElementById('postPopup');
 const darkmode = localStorage.getItem("dark-mode");
@@ -278,6 +281,7 @@ if (darkmode === "on"){
     khungnoidung.style.backgroundColor = "#1c2839";
     khungnoidung.style.color = "white";
     dichuyen1.style.color = "white";
+    dangxuat.style.color = "white";
     baiviet.style.backgroundColor = "#1c2839";
     baiviet.style.color = "white";
     postopup.style.backgroundColor = "#1c2839";
@@ -295,6 +299,7 @@ if (document.body.classList.contains('dark-mode')) {
     khungnoidung.style.backgroundColor = "#1c2839";
     khungnoidung.style.color = "white";
     dichuyen1.style.color = "white";
+    dangxuat.style.color = "white";
     baiviet.style.backgroundColor = "#1c2839";
     baiviet.style.color = "white";
     postopup.style.backgroundColor = "#1c2839";
@@ -309,6 +314,7 @@ else{
     body.style.backgroundColor ="white";
     khungnoidung.style.backgroundColor = "white";
     khungnoidung.style.color = "black";
+    dangxuat.style.color = "black";
     dichuyen1.style.color = "black";
     baiviet.style.backgroundColor = "white";
     baiviet.style.color = "black";

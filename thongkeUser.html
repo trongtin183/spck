@@ -31,7 +31,7 @@
     }
     .tieude{
         font-weight: bolder;
-        font-size: 40px;
+        font-size: 30px;
         margin-top: 2px;
     }
     .xinchao{
@@ -50,9 +50,6 @@
         border: none;
         cursor: pointer;
     }
-    .dichuyen:hover{
-        background-color: #e6e6e6;
-    }
     .dichuyen1{
         width: 90px;
     }
@@ -62,20 +59,17 @@
         background-color: white;
         border: none;
         cursor: pointer;
-        
     }
-   
     .dangxuat{
-        background-color:#f70076;
+        background: none;
         width: 100px;
         height: 40px;
         border-radius: 30px;
         border: none;
-        color: white;
         cursor: pointer;
     }
-    .dangxuat:hover{
-        background-color:  #fa66ad ;
+    .dangxuat:hover, .dichuyen:hover{
+        background-color: #c7c7c7;
         font-weight: bolder;
     }
     .chung{
@@ -116,7 +110,6 @@
             <button class="dichuyen dichuyen2" onclick="location.href='user.html'">Trung tâm nội dung</button>
             <button class="dangxuat" onclick="logout()">Đăng xuất</button>
             <button id="chedotoi" style="font-size: 30px;">&#127774;</button>
-            
         </div>
     </div>
         <div class="chung">
@@ -147,8 +140,5 @@
         </div>
         <script src="main.js"></script>
         <script src="thongkeUser.js"></script>
-        <script>
-            thongkebaivietcuatoi();
-        </script>
 </body>
 </html>

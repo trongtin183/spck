@@ -16,7 +16,7 @@
     }
     .topbar{
         background-color: white;
-            box-sizing: border-box;
+        box-sizing: border-box;
         width: 100%;
         height: auto;
         display: flex;
@@ -27,7 +27,7 @@
     }
     .tieude{
         font-weight: bolder;
-        font-size: 35px;
+        font-size: 30px;
         margin-top: 2px;
     }
     .tieudephai{
@@ -50,9 +50,6 @@
         border: none;
         cursor: pointer;
     }
-    .dichuyen:hover{
-        background-color: #e6e6e6;
-    }
     .dichuyen1{
         width: 90px;
     }
@@ -64,16 +61,15 @@
         cursor: pointer;
     }
     .dangxuat{
-        background-color: #f70076;
+        background: none;
         width: 100px;
         height:40px;
         border-radius: 30px;
         border: none;
-        color: white;
         cursor: pointer;
     }
-    .dangxuat:hover{
-        background-color: #fa66ad ;
+    .dangxuat:hover, .dichuyen:hover{
+        background-color: #c7c7c7;
         font-weight: bolder;
     }
     .trang{
@@ -306,9 +302,9 @@
         <div class="baiviet">
             <h3>Danh sách bài viết</h3>
             <div style="display: flex; justify-content: space-between; padding: 2px 40px 0px 40px;">
-                <input type="text" placeholder="Tìm kiếm" id="timkiemtieude" oninput="timkiemTieuDe()" class="input1" style="width: 50%;">
+                <input type="text" placeholder="Tìm kiếm theo tiêu đề" id="timkiemtieude" oninput="timkiemTieuDe()" class="input1" style="width: 50%;">
                 <select name="" id="locchude" onchange="locBaiTheoChuDe()">
-                    <option value="Tất cả">Tất cả</option>
+                    <option value="Tất cả">Tất cả chủ đề</option>
                 </select>
             </div>
             <div id="feed"></div>
@@ -320,8 +316,5 @@
     </div>
     <script src="main.js"></script>
     <script src="user.js"></script>
-    <script>
-        locChuDe();
-    </script>
 </body>
 </html>

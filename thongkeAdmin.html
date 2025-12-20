@@ -27,7 +27,7 @@
     }
     .tieude{
         font-weight: bolder;
-        font-size: 35px;
+        font-size: 30px;
         margin-top: 2px;
     }
     .xinchao{
@@ -53,21 +53,16 @@
         cursor: pointer;
         background-color: white;
     }
-    .dichuyen:hover{
-        background-color: #c7c7c7;
-    }
     .dangxuat{
-        background-color: #f70076;
+        background: none;
         width: 100px;
         height: 40px;
         border-radius: 30px;
         border: none;
-        color: white;
         cursor: pointer;
-        
     }
-    .dangxuat:hover{
-        background-color: #fa66ad ;
+    .dangxuat:hover, .dichuyen:hover{
+        background-color: #c7c7c7;
         font-weight: bolder;
     }
     .chung{
@@ -99,7 +94,7 @@
     }
     .thongke{
         width: 40%;
-        min-height: 530px;
+        height: 530px;
         background-color: white;
         border-radius: 20px;
         box-shadow: 0 4px 8px rgba(0,0,0,0.3);
@@ -278,9 +273,9 @@
         <div class="baiviet">
             <h3>Danh sách bài viết</h3>
             <div style="display: flex; justify-content: space-between; padding: 2px 40px 0px 40px;">
-                <input type="text" placeholder="Tìm kiếm" id="timkiemtieude" oninput="timkiemTieuDe()" class="input1" style="width: 50%;">
+                <input type="text" placeholder="Tìm kiếm theo tiêu đề" id="timkiemtieude" oninput="timkiemTieuDe()" class="input1" style="width: 50%;">
                 <select name="" id="locchude" onchange="locBaiTheoChuDe()">
-                    <option value="Tất cả">Tất cả</option>
+                    <option value="Tất cả">Tất cả chủ đề</option>
                 </select>
             </div>
             <div id="feed"></div>

@@ -40,9 +40,9 @@ function hienthidanhsachtaikhoan(){
                 <div class="taikhoan2">${element.role}</div>
                 <div class="taikhoan3">${element.created}</div>
                 <div class="taikhoan4">${element.username === NguoiDung
-                        ? `<span style="color: green;">Đang đăng nhập</span>`
-                        : `<button onclick="xoataikhoan(${index})" class="delete">Xóa</button>`
-                    }</div>
+                    ? `<span style="color: green;">Đang đăng nhập</span>`
+                    : `<button onclick="xoataikhoan(${index})" class="delete">Xóa</button>`
+                }</div>
             </div>`
     });
     document.getElementById("danhsachtaikhoan").innerHTML = html;
@@ -63,6 +63,7 @@ const dichuyen1 = document.querySelector('.dichuyen1');
 const body = document.querySelector('body');
 const tieudetrai = document.querySelector('.tieudetrai');
 const taikhoan2 = document.querySelector('.taikhoan2');
+const dangxuat = document.querySelector('.dangxuat');
 const darkmode = localStorage.getItem("dark-mode");
 if (darkmode === "on"){
     document.body.classList.add("dark-mode");
@@ -70,6 +71,7 @@ if (darkmode === "on"){
     container.style.backgroundColor = "#1c2839";
     body.style.backgroundColor ="#0f1629";
     dichuyen1.style.color = "white";
+    dangxuat.style.color = "white";
     bocuc.style.backgroundColor = "#1c2839";
     bocuc.style.color = "white";
     btn.innerHTML = "&#127769;";
@@ -85,6 +87,7 @@ btn.addEventListener('click', () => {
         container.style.backgroundColor = "#1c2839";
         body.style.backgroundColor ="#0f1629";
         dichuyen1.style.color = "white";
+        dangxuat.style.color = "white";
         bocuc.style.backgroundColor = "#1c2839";
         bocuc.style.color = "white";
         topbar.style.backgroundColor = "#0f1629";
@@ -101,6 +104,7 @@ btn.addEventListener('click', () => {
         container.style.backgroundColor="white";
         body.style.backgroundColor ="white";
         dichuyen1.style.color = "black";
+        dangxuat.style.color = "black";
         topbar.style.backgroundColor = "white";
         tieudetrai.style.color = "black";
         btn.style.backgroundColor="white"
